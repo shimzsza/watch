@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Anime Streamer - Professional Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎥</text></svg>"> <!-- Simple icon -->
+</head>
+<body>
+    <header>
+        <h1>My Anime Streamer</h1>
+        <nav>
+            <ul>
+                <li><a href="#" onclick="showCategory('all')">All</a></li>
+                <li><a href="#" onclick="showCategory('anime')">Anime</a></li>
+                <li><a href="#" onclick="showCategory('movies')">Movies</a></li>
+                <li><a href="#" onclick="showCategory('series')">Series</a></li>
+            </ul>
+            <input type="text" id="search" placeholder="Search videos..." onkeyup="searchVideos()">
+        </nav>
+    </header>
+
+    <main>
+        <aside id="video-list">
+            <h2>Video Library</h2>
+            <ul id="video-items">
+                <!-- Videos populated by JS -->
+            </ul>
+        </aside>
+
+        <section id="player-section">
+            <div id="video-container">
+                <div id="loading-spinner" class="spinner hidden"></div>
+                <p id="loading-message">Select a video to play</p>
+            </div>
+            <div id="video-info">
+                <h3 id="video-title">Select a video to play</h3>
+                <p id="video-description">Description here.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 My Anime Streamer. Built with HTML, CSS, and JS.</p>
+    </footer>
+
+    <script src="js.js"></script>
+</body>
+</html>
